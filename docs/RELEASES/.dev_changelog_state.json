@@ -1,5 +1,5 @@
 {
-  "last_main_sha": "52c66323c5ccf1a4900533cf10b64dee0d6019c0",
+  "last_main_sha": "847e83a8f378697c24b73031a9ce7220cf8bb7d3",
   "recorded_events": [
     "chapter_closed:MVP1-DistStatsLeg-Closeout-Slice005",
     "chapter_closed:MSOS-DistDemo-Closeout-Slice005",
@@ -1814,6 +1814,7 @@
     "dca0441b1cbe38d8bca825ebe5eecd771f4bcb34",
     "2300ede8dc177e5f94833b24b755b2163e790025",
     "33a98e7584cebb1a0c911ca4c01ee63596da2935",
-    "52c66323c5ccf1a4900533cf10b64dee0d6019c0"
+    "52c66323c5ccf1a4900533cf10b64dee0d6019c0",
+    "847e83a8f378697c24b73031a9ce7220cf8bb7d3"
   ]
 }
