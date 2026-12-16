@@ -4,7 +4,7 @@ Human-readable release notes for work that landed on `main`. Updated on merge, d
 
 ## 2026-12-16
 
-_No merges to `main`._
+- `edf24650` — Control-plane: dev changelog
 
 ## 2026-12-15
 
