@@ -2,8 +2,13 @@
 
 Human-readable release notes for work that landed on `main`. Updated on merge, daily (UTC), and chapter closeout.
 
+## 2026-12-17
+
+_No merges to `main`._
+
 ## 2026-12-16
 
+- `ce9a54f1` — Control-plane: dev changelog
 - `edf24650` — Control-plane: dev changelog
 
 ## 2026-12-15
