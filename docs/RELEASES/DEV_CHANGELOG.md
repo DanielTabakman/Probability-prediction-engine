@@ -2,9 +2,13 @@
 
 Human-readable release notes for work that landed on `main`. Updated on merge, daily (UTC), and chapter closeout.
 
-## 2026-12-30
+## 2026-12-31
 
 _No merges to `main`._
+
+## 2026-12-30
+
+- `7c4449ea` — Control-plane: dev changelog
 
 ## 2026-12-29
 
